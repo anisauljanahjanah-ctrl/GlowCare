@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart | GlowCare</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="cart">
+    <header class="site-header" id="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">G</span><span>GlowCare</span></a><label class="global-search"><span>Search</span><input id="global-search" type="search" placeholder="Search produk..." /></label><div class="header-actions"><a class="icon-btn" href="wishlist.html">❤️<span class="wishlist-count">0</span></a><a class="icon-btn" href="cart.html">🛒<span class="cart-count">0</span></a><a class="icon-btn" href="profile.html">👤</a></div></div><nav class="navbar"><div class="container nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a class="active" href="cart.html">Cart</a><a href="checkout.html">Checkout</a></div></nav></header>
+    <main class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="section-kicker">Shopping Cart</p><h1>Keranjang Belanja</h1></div><a class="btn btn-secondary" href="shop.html">Lanjut Belanja</a></div>
+        <div class="cart-layout">
+          <section class="cart-card"><div class="cart-table" id="cart-page-items"></div></section>
+          <aside class="summary-card">
+            <h2>Ringkasan</h2>
+            <label class="field-label">Voucher<input id="voucher-code" type="text" placeholder="GLOW15" /></label>
+            <button class="btn btn-secondary full" id="apply-voucher" type="button">Apply Voucher</button>
+            <div id="cart-totals"></div>
+            <a class="btn btn-primary full" id="checkout-link" href="checkout.html">Checkout</a>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="footer"><div class="container footer-grid"><div><h3>GlowCare</h3><p>Cart tersimpan di browser kamu.</p></div><div><h3>Menu</h3><a href="shop.html">Shop</a></div><div><h3>Help</h3><a href="contact.html">Contact</a></div></div></footer>
+    <div class="toast" id="toast"></div>
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | GlowCare</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/checkout.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="checkout">
+    <header class="site-header" id="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark">G</span><span>GlowCare</span></a><label class="global-search"><span>Search</span><input id="global-search" type="search" placeholder="Search produk..." /></label><div class="header-actions"><a class="icon-btn" href="wishlist.html">❤️<span class="wishlist-count">0</span></a><a class="icon-btn" href="cart.html">🛒<span class="cart-count">0</span></a><a class="icon-btn" href="profile.html">👤</a></div></div><nav class="navbar"><div class="container nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a class="active" href="checkout.html">Checkout</a></div></nav></header>
+    <main class="section">
+      <div class="container checkout-layout">
+        <form class="checkout-card" id="checkout-form">
+          <p class="section-kicker">Checkout</p>
+          <h1>Informasi Pembeli</h1>
+          <div class="form-grid">
+            <label>Nama<input name="name" required placeholder="Anisa" /></label>
+            <label>No HP<input name="phone" required placeholder="0812xxxxxxx" /></label>
+            <label>Email<input name="email" type="email" required placeholder="anisa@email.com" /></label>
+            <label>Kota<input name="city" required placeholder="Jakarta" /></label>
+            <label>Provinsi<input name="province" required placeholder="DKI Jakarta" /></label>
+            <label>Kode Pos<input name="postal" required placeholder="12345" /></label>
+            <label class="wide">Alamat<textarea name="address" rows="4" required placeholder="Alamat lengkap"></textarea></label>
+          </div>
+          <div class="payment-options">
+            <h2>Pembayaran</h2>
+            <label><input type="radio" name="payment" value="QRIS" checked /> QRIS</label>
+            <label><input type="radio" name="payment" value="DANA" /> DANA</label>
+            <label><input type="radio" name="payment" value="Cash" /> Cash</label>
+          </div>
+          <button class="btn btn-primary" type="submit">Bayar</button>
+        </form>
+        <aside class="summary-card"><h2>Ringkasan Pesanan</h2><div id="checkout-summary"></div></aside>
+      </div>
+    </main>
+    <div class="toast" id="toast"></div>
+    <script src="js/script.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
