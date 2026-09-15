@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title">
+  <title id="title">Hydra Dew Serum</title>
+  <rect width="640" height="600" fill="#F4FCF8"/>
+  <circle cx="106" cy="136" r="42" fill="#FFD8E1"/>
+  <circle cx="514" cy="148" r="78" fill="#D9F3ED"/>
+  <ellipse cx="320" cy="520" rx="140" ry="34" fill="#35756E" opacity=".13"/>
+  <rect x="240" y="126" width="160" height="374" rx="70" fill="#fff"/>
+  <rect x="270" y="72" width="100" height="104" rx="24" fill="#241B20"/>
+  <rect x="260" y="262" width="120" height="154" rx="24" fill="#1F9A8A"/>
+  <path d="M320 214c32 35 54 66 54 94 0 33-24 58-54 58s-54-25-54-58c0-28 22-59 54-94Z" fill="#D9F3ED" opacity=".72"/>
+  <text x="320" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fff">Hydra</text>
+  <text x="320" y="364" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#fff">Serum</text>
+</svg>

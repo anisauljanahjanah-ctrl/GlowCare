@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title">
+  <title id="title">Glow Cleanser</title>
+  <rect width="640" height="600" fill="#FFF3EE"/>
+  <circle cx="116" cy="116" r="62" fill="#D9F3ED"/>
+  <circle cx="548" cy="102" r="34" fill="#F7B6C7"/>
+  <ellipse cx="320" cy="520" rx="182" ry="34" fill="#8B475A" opacity=".14"/>
+  <path d="M232 160h176c26 0 48 22 48 48v266c0 26-22 48-48 48H232c-26 0-48-22-48-48V208c0-26 22-48 48-48Z" fill="#fff"/>
+  <path d="M239 103h162c14 0 26 12 26 26v54H213v-54c0-14 12-26 26-26Z" fill="#D84D73"/>
+  <rect x="214" y="270" width="212" height="154" rx="8" fill="#FFE1DC"/>
+  <text x="320" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#9F294D">Glow</text>
+  <text x="320" y="374" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" fill="#9F294D">Cleanser</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 600" role="img" aria-labelledby="title">
+  <title id="title">Barrier Cream</title>
+  <rect width="640" height="600" fill="#FFFAF2"/>
+  <circle cx="128" cy="124" r="58" fill="#F4CB77" opacity=".5"/>
+  <circle cx="530" cy="150" r="54" fill="#FFD8E1"/>
+  <ellipse cx="320" cy="514" rx="188" ry="36" fill="#8B475A" opacity=".12"/>
+  <rect x="174" y="222" width="292" height="236" rx="62" fill="#fff"/>
+  <rect x="202" y="158" width="236" height="98" rx="36" fill="#F7B6C7"/>
+  <rect x="212" y="298" width="216" height="96" rx="12" fill="#FFF1EB"/>
+  <text x="320" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#9F294D">Barrier</text>
+  <text x="320" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#9F294D">Cream</text>
+  <path d="M249 428c38 20 104 20 142 0" stroke="#D84D73" stroke-width="12" stroke-linecap="round" opacity=".38"/>
+</svg>

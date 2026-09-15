@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" role="img" aria-labelledby="title desc">
+  <title id="title">Rangkaian produk GlowCare</title>
+  <desc id="desc">Ilustrasi kemasan cleanser, serum, dan cream GlowCare.</desc>
+  <defs>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFD8E1"/>
+      <stop offset="1" stop-color="#D84D73"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#DDF7F0"/>
+      <stop offset="1" stop-color="#1F9A8A"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="32" stdDeviation="28" flood-color="#5a2636" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <ellipse cx="458" cy="633" rx="322" ry="42" fill="#8B475A" opacity=".14"/>
+  <g filter="url(#shadow)">
+    <path d="M314 212h172c31 0 56 25 56 56v287c0 31-25 56-56 56H314c-31 0-56-25-56-56V268c0-31 25-56 56-56Z" fill="#fff"/>
+    <path d="M290 287h220v162H290z" fill="url(#pink)"/>
+    <path d="M334 162h132c14 0 25 11 25 25v44H309v-44c0-14 11-25 25-25Z" fill="#F8B0C0"/>
+    <text x="400" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">GlowCare</text>
+    <text x="400" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#fff">Barrier Cream</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="539" y="92" width="146" height="495" rx="62" fill="#fff"/>
+    <rect x="572" y="38" width="80" height="98" rx="22" fill="#241B20"/>
+    <rect x="555" y="242" width="114" height="188" rx="28" fill="url(#green)"/>
+    <text x="612" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fff">Hydra</text>
+    <text x="612" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#fff">Serum</text>
+  </g>
+  <g filter="url(#shadow)">
+    <path d="M163 261h113c24 0 44 20 44 44v249c0 24-20 44-44 44H163c-24 0-44-20-44-44V305c0-24 20-44 44-44Z" fill="#fff"/>
+    <path d="M158 207h123c13 0 24 11 24 24v44H134v-44c0-13 11-24 24-24Z" fill="#D84D73"/>
+    <path d="M145 352h148v130H145z" fill="#FFE4DD"/>
+    <text x="219" y="421" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#9F294D">Cleanser</text>
+  </g>
+  <circle cx="752" cy="183" r="28" fill="#F4CB77" opacity=".7"/>
+  <circle cx="728" cy="516" r="18" fill="#D84D73" opacity=".34"/>
+  <circle cx="120" cy="160" r="20" fill="#1F9A8A" opacity=".28"/>
+</svg>
